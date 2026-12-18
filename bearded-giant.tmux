@@ -295,8 +295,9 @@ main() {
   set status-interval "5"
 
   # messages
-  set message-style "fg=${thm_fg},bg=${thm_purple},align=centre"
-  set message-command-style "fg=${thm_fg},bg=${thm_purple},align=centre"
+  # fill: tmux 3.9 overlays messages on the status line and only covers its full width with fill
+  set message-style "fg=${thm_fg},bg=${thm_purple},fill=${thm_purple},align=centre"
+  set message-command-style "fg=${thm_fg},bg=${thm_purple},fill=${thm_purple},align=centre"
 
   # panes
   set pane-border-style "fg=${thm_gray}"
